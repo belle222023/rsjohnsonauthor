@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R.S. Johnson — Author | After This</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div id="progress-bar"></div>
+
+<!-- HEADER -->
+<header id="header">
+    <nav>
+        <a href="#" class="logo">✦ R.S. JOHNSON ✦</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a class="nav-item active" onclick="show(event,'home')">HOME</a></li>
+            <li><a class="nav-item" onclick="show(event,'about')">ABOUT</a></li>
+            <li><a class="nav-item" onclick="show(event,'books')">BOOKS</a></li>
+            <li><a class="nav-item" onclick="show(event,'reviews')">REVIEWS</a></li>
+            <li><a class="nav-item" onclick="show(event,'gallery')">GALLERY</a></li>
+            <li><a class="nav-item" onclick="show(event,'contact')">CONTACT</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME -->
+<main id="home" class="page active">
+    <section class="hero">
+        <div class="hero-bg-lines"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">CHRISTIAN AUTHOR · STORYTELLER · MARATHON RUNNER</p>
+            <h1>R.S. Johnson<span class="hero-italic">Where Faith Meets Fiction</span></h1>
+            <p class="hero-subtitle">Exploring life, death, and judgment through the lens of Scripture — one story at a time.</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="show(event,'books')">EXPLORE BOOKS</button>
+                <button class="btn btn-secondary" onclick="show(event,'about')">ABOUT THE AUTHOR</button>
+            </div>
+        </div>
+
+        <div class="book-showcase reveal">
+            <div class="showcase-content">
+                <!-- CHANGE 1: Real book cover image instead of emoji -->
+                <div class="showcase-image">
+                    <img src="book-cover.png" alt="After This — Life, Death &amp; The Judgment by Randall Johnson">
+                </div>
+                <div class="showcase-text">
+                    <h3>After This</h3>
+                    <p>A groundbreaking Christian novel that confronts the questions most avoid — death, judgment, and what comes after. Divinely inspired through dreams given by God's Holy Spirit, and uniquely compelling.</p>
+                    <div class="showcase-stats">
+                        <div class="stat"><div class="stat-number">✝</div><div class="stat-label">Faith-Based</div></div>
+                        <div class="stat"><div class="stat-number">★★★★★</div><div class="stat-label">Reviews</div></div>
+                        <div class="stat"><div class="stat-number">Novel</div><div class="stat-label">Genre</div></div>
+                    </div>
+                    <a href="https://www.amazon.com/AFTER-THIS-Life-Death-Judgment-ebook/dp/B09Y1WQLB1" target="_blank" class="amazon-badge">
+                        <svg viewBox="0 0 24 24"><path d="M.045 18.02c.072-.116.187-.124.348-.022 3.636 2.11 7.594 3.166 11.87 3.166 2.852 0 5.668-.588 8.447-1.76.306-.13.577-.087.41.29-1.527 3.21-4.927 4.84-8.946 4.84-5.006 0-9.07-2.5-12.13-7.514zm7.817-9.03c0-1.012-.966-1.808-2.16-1.808-1.234 0-2.063.796-2.063 1.808v.28c0 .21.168.42.406.42h3.41c.238 0 .406-.21.406-.42v-.28zm8.07 0c0-1.012-.966-1.808-2.16-1.808-1.234 0-2.063.796-2.063 1.808v.28c0 .21.168.42.406.42h3.41c.238 0 .406-.21.406-.42v-.28zM12 14.16c-2.268 0-3.96-1.12-5.31-3.36-.21-.336-.042-.672.336-.672h9.948c.378 0 .546.336.336.672-1.35 2.24-3.042 3.36-5.31 3.36z"/></svg>
+                        GET ON AMAZON
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="featured-author reveal">
+            <div style="display:flex;align-items:center;justify-content:center">
+                <!-- CHANGE 2: Real author portrait instead of emoji -->
+                <div class="author-image-frame">
+                    <img src="g2.jpg" alt="Randall S. Johnson">
+                </div>
+            </div>
+            <div class="author-info">
+                <h4>MEET THE AUTHOR</h4>
+                <h2>Randall S. Johnson</h2>
+                <p class="author-tagline">Christian Author, Marathon Runner &amp; Visionary Storyteller</p>
+                <p class="author-bio">First and foremost, I am a Christian — happily married to my wife Cynthia for 40 years. I grew up in Grand Rapids, Michigan, studied Package Engineering at Michigan State University, and built a career that led me to Eastman Kodak in New York. After quitting smoking, I took up running, completing 27 full marathons with a personal record of 2:46 — and logging over 35,000 miles. God gave me a gift for writing I didn't know I had, and He used it to call forth <em>After This</em>.</p>
+                <div class="author-stats">
+                    <div class="a-stat"><span class="a-stat-num">27</span><span class="a-stat-text">Marathons</span></div>
+                    <div class="a-stat"><span class="a-stat-num">35K+</span><span class="a-stat-text">Miles Run</span></div>
+                    <div class="a-stat"><span class="a-stat-num">40</span><span class="a-stat-text">Years Married</span></div>
+                </div>
+                <button class="btn btn-primary" onclick="show(event,'about')">READ FULL BIO</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ABOUT -->
+<main id="about" class="page">
+    <section class="section">
+        <div class="section-header reveal">
+            <span class="section-eyebrow">THE AUTHOR</span>
+            <h2 class="section-title">Randall S. Johnson</h2>
+            <div class="section-rule"></div>
+            <p class="section-subtitle">Christian, husband, marathoner, and divinely inspired novelist</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-image-wrap reveal reveal-left">
+                <div class="about-portrait">
+                    <img src="g2.jpg" alt="Randall S. Johnson">
+                </div>
+                <div class="about-quote">
+                    <p>"Jesus first, Others second, I'm third."</p>
+                    <cite>— R.S. JOHNSON · LIFE MOTTO</cite>
+                </div>
+                <div class="sidebar-facts">
+                    <div class="sidebar-fact"><span class="sf-label">HOMETOWN</span><span class="sf-value">Grand Rapids, Michigan</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">BASED IN</span><span class="sf-value">Rochester, NY &amp; St. Petersburg, FL</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">EDUCATION</span><span class="sf-value">Michigan State University — Package Engineering</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">CAREER</span><span class="sf-value">Eastman Kodak Company, New York</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">MARRIED TO</span><span class="sf-value">Cynthia — 40 Years</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">HIGH SCHOOL</span><span class="sf-value">Football, Tennis &amp; Cross Country</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">MARATHONS</span><span class="sf-value">27 Completed · PR: 2hr 46min</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">MILES RUN</span><span class="sf-value">35,000+ Miles on the Road</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">NATIONAL RECORD</span><span class="sf-value">Marathon at Age 39</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">UNIQUE FACT</span><span class="sf-value">Left-handed, former single-parent father</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">HOBBIES</span><span class="sf-value">Boating, Biking, Traveling, Cruising, Dining Out</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">INFLUENCES</span><span class="sf-value">Asimov, Bradley, the Gospels, C.S. Lewis</span></div>
+                    <div class="sidebar-fact"><span class="sf-label">WEBSITE</span><span class="sf-value">randallsjohnson.org</span></div>
+                </div>
+            </div>
+
+            <div class="about-text">
+                <div class="about-section-block reveal">
+                    <h3>Who I Am</h3>
+                    <p>First and foremost, I am a Christian and am happily married to my wife, Cynthia, of 40 years. I grew up in Grand Rapids, Michigan, and attended the local high school, being active in football, tennis, and cross country.</p>
+                    <p>After graduation, I studied at Michigan State University and received a bachelor's degree in Package Engineering. After building my career in Michigan and Indiana, I settled in New York working for Eastman Kodak Company, where I met my wife, Cindy. After smoking for nine years, I quit and took up running. This decision grew into the completion of 27 full marathons, with a personal record of two hours and 46 minutes, and logging over 35,000 miles on the road.</p>
+                    <p>Since becoming a Christian, we have been active in our church, traveling between Florida and New York and enjoying the seasonal weather. We enjoy boating, biking, traveling, cruising, and dining out.</p>
+                </div>
+                <div class="about-section-block reveal">
+                    <h3>What Inspired Me to Become a Writer</h3>
+                    <p>I discovered a talent I had for writing when I entered a writing contest for a local newspaper — the "Mother's Day Contest" — and explained why the mother in our family needed to be named "Mother of the Year." My entry garnered first place, and Cindy won some nice prizes. That contest cemented in my mind a talent given by God that I didn't know I had.</p>
+                </div>
+                <div class="about-section-block reveal">
+                    <h3>What Inspired <em>After This</em></h3>
+                    <p>Not <em>what</em>, but <em>who</em>... God, through His Holy Spirit, gave me a series of dreams regarding a book He wanted me to write. After counseling with my wife, Cynthia, I decided to go ahead and write <em>After This</em>. The book virtually wrote itself with His guidance and with my fingers doing the typing.</p>
+                </div>
+                <div class="about-section-block reveal">
+                    <h3>How My Background Influenced My Writing</h3>
+                    <p>Largely, my background did not influence me very much in my writing endeavors. I was a geek in school, excelling in the sciences and math while struggling in English and social studies. I had to develop my writing skills when I had to do reports and essays in college and in business.</p>
+                </div>
+                <div class="about-section-block reveal">
+                    <h3>Authors &amp; Books That Influenced Me Most</h3>
+                    <p>Early on, I was into science fiction — Asimov and Bradley. Later on, it was the Gospels and C.S. Lewis. I also took a <em>"Great Courses"</em> DVD series on <em>"How to Write Great Fiction,"</em> which gave me invaluable tips and suggestions on how to improve my writing skills.</p>
+                </div>
+                <div class="about-section-block reveal">
+                    <h3>A Surprising Fact About Me</h3>
+                    <p>I am unique — a left-handed, single-parent father (before Cindy), packaging engineering author, marathon-running retiree, and husband. Another surprising fact? I held the national record for running a measured marathon at 39 years old.</p>
+                </div>
+                <div class="about-section-block reveal">
+                    <h3>Themes &amp; Messages I Explore</h3>
+                    <p>Everything gospel, with a thread of fiction. My goal is to present the gospel truths in fictional real-life situations that entertain as well as educate.</p>
+                </div>
+                <div class="about-section-block reveal">
+                    <h3>What Makes <em>After This</em> Unique</h3>
+                    <p>Where have you read a novel that deals with death and the ultimate judgment? You have not — because the subject of death and subsequent judgment is not one that people are willing to ponder and make changes in their lives. <em>After This</em> puts the subject right in their face and forces the reader to at least contemplate their own life.</p>
+                </div>
+                <div class="about-section-block reveal">
+                    <h3>What I Want Readers to Remember</h3>
+                    <p>I would want the reader to contemplate: <em>"Where will I be After This?"</em> There is an answer, and it depends on how the reader answers the question: <em>"Who is Jesus?"</em></p>
+                </div>
+                <div class="about-life-sentence reveal">
+                    <span class="als-label">IF MY LIFE WERE SUMMARIZED IN ONE SENTENCE:</span>
+                    <blockquote>"Jesus first, Others second, I'm third."</blockquote>
+                </div>
+                <div class="about-section-block reveal">
+                    <h3>Upcoming Projects</h3>
+                    <p>I have a second Christian novel soon to be released and have preliminary concepts for several others. The second novel is currently being held in anticipation of an acquisition.</p>
+                </div>
+                <div class="reveal" style="margin-top:2.5rem">
+                    <a href="https://www.amazon.com/AFTER-THIS-Life-Death-Judgment-ebook/dp/B09Y1WQLB1" target="_blank" class="amazon-badge">
+                        <svg viewBox="0 0 24 24"><path d="M.045 18.02c.072-.116.187-.124.348-.022 3.636 2.11 7.594 3.166 11.87 3.166 2.852 0 5.668-.588 8.447-1.76.306-.13.577-.087.41.29-1.527 3.21-4.927 4.84-8.946 4.84-5.006 0-9.07-2.5-12.13-7.514zm7.817-9.03c0-1.012-.966-1.808-2.16-1.808-1.234 0-2.063.796-2.063 1.808v.28c0 .21.168.42.406.42h3.41c.238 0 .406-.21.406-.42v-.28zm8.07 0c0-1.012-.966-1.808-2.16-1.808-1.234 0-2.063.796-2.063 1.808v.28c0 .21.168.42.406.42h3.41c.238 0 .406-.21.406-.42v-.28zM12 14.16c-2.268 0-3.96-1.12-5.31-3.36-.21-.336-.042-.672.336-.672h9.948c.378 0 .546.336.336.672-1.35 2.24-3.042 3.36-5.31 3.36z"/></svg>
+                        GET <em>AFTER THIS</em> ON AMAZON
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- BOOKS -->
+<main id="books" class="page">
+    <section class="section">
+        <div class="section-header reveal">
+            <span class="section-eyebrow">LITERARY WORKS</span>
+            <h2 class="section-title">Books by R.S. Johnson</h2>
+            <div class="section-rule"></div>
+            <p class="section-subtitle">Faith-driven fiction that confronts the questions few dare to ask</p>
+        </div>
+        <div class="books-grid books-grid--single">
+            <div class="book-card reveal reveal-delay-1">
+                <div class="book-cover">
+                    <div class="book-cover-shine"></div>
+                    <img src="book-cover.png" alt="After This Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="book-category">CHRISTIAN FICTION</div>
+                    <h3 class="book-title">After This: Life, Death &amp; Judgment</h3>
+                    <p class="book-author">R.S. Johnson</p>
+                    <p class="book-description">Where have you read a novel dealing with death and ultimate judgment? Inspired by divine dreams through the Holy Spirit, this book places that question right in the reader's face — and demands an answer about eternity.</p>
+                    <div class="book-rating"><span class="stars">★★★★★</span><span class="rating-number">5.0</span></div>
+                    <div class="book-footer">
+                        <a href="https://www.amazon.com/AFTER-THIS-Life-Death-Judgment-ebook/dp/B09Y1WQLB1" target="_blank" class="read-more">Get on Amazon →</a>
+                        <span class="price">Kindle &amp; Print</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- REVIEWS -->
+<main id="reviews" class="page">
+    <section class="section">
+
+        <div class="section-header reveal">
+            <span class="section-eyebrow">CRITICAL ACCLAIM</span>
+            <h2 class="section-title">What the Critics Say</h2>
+            <div class="section-rule"></div>
+            <p class="section-subtitle">Professional reviews of <em>After This: Life, Death &amp; Judgment</em></p>
+        </div>
+
+        <div class="reviews-hero reveal">
+            <p class="reviews-hero-quote">
+                "A bold, thought-provoking, and spiritually grounded novel that accomplishes what the best Christian fiction strives to do — it tells a compelling story while inviting readers to consider eternal truths."
+            </p>
+            <span class="reviews-hero-source">— Pacific Book Review</span>
+            <div class="reviews-stars-row">
+                <span class="stars">★★★★★</span>
+                <span>Acclaimed by Pacific Book Review · Clarion · Kirkus</span>
+            </div>
+        </div>
+
+        <div class="reviews-grid">
+
+            <div class="review-card reveal reveal-delay-1">
+                <div class="review-publication">
+                    <span class="review-pub-name">Pacific Book Review</span>
+                    <span class="review-stars">★★★★★</span>
+                </div>
+                <div class="review-highlight">
+                    <p>"It tells a compelling story while inviting readers to consider eternal truths."</p>
+                </div>
+                <p class="review-body">
+                    In <em>After This: Life, Death &amp; The Judgment</em>, Randall Johnson delivers an ambitious and spiritually resonant narrative that examines the eternal consequences of earthly choices. This is not merely a character-driven drama, but a theological meditation rendered through fiction. Johnson's prose is straightforward yet purposeful, allowing the gravity of the message to carry emotional weight. <em>After This</em> is a bold, thought-provoking, and spiritually grounded novel that accomplishes what the best Christian fiction strives to do.
+                </p>
+                <div class="review-footer">
+                    <span class="review-type">Professional Review</span>
+                    <span class="review-verdict">Spiritually Resonant</span>
+                </div>
+            </div>
+
+            <div class="review-card reveal reveal-delay-2">
+                <div class="review-publication">
+                    <span class="review-pub-name">Clarion Review</span>
+                    <span class="review-stars">★★★★★</span>
+                </div>
+                <div class="review-highlight">
+                    <p>"Throughout, Johnson emphasizes that motives and matters of the heart carry eternal weight."</p>
+                </div>
+                <p class="review-body">
+                    Framed by the verse from Hebrews 9:27, the novel follows six individuals over the course of a single pivotal day, inviting readers to examine life through the lens of faith, consequence, and ultimate judgment. Johnson carefully develops their backgrounds, allowing readers to see not only present circumstances but also the formative moments that led them there. <em>After This: Life, Death and The Judgment</em> is a contemplative and purposeful novel that urges readers to consider their own lives in light of eternity. It is a meaningful and engaging work that will resonate strongly with Christian fiction audiences.
+                </p>
+                <div class="review-footer">
+                    <span class="review-type">Professional Review</span>
+                    <span class="review-verdict">Contemplative &amp; Purposeful</span>
+                </div>
+            </div>
+
+            <div class="review-card reveal reveal-delay-3">
+                <div class="review-publication">
+                    <span class="review-pub-name">Kirkus Reviews</span>
+                    <span class="review-stars">★★★★★</span>
+                </div>
+                <div class="review-highlight">
+                    <p>"The principle that one reaps what one sows shapes every arc."</p>
+                </div>
+                <p class="review-body">
+                    Death is often dismissed as an interruption to the business of living. In Randall Johnson's <em>After This: Life, Death &amp; The Judgment</em>, it is portrayed instead as a divine appointment. Drawing from Scripture and anchored firmly in a biblical worldview, Johnson constructs a narrative that peers beyond the visible world into the unseen realm where thoughts are uncovered, motives examined, and eternity presses close. Johnson's prose is direct and purposeful, allowing Scripture to serve as structural foundation rather than ornament. A thoughtful, spiritually resonant novel that challenges readers to consider their own trajectory beyond the final breath.
+                </p>
+                <div class="review-footer">
+                    <span class="review-type">Professional Review</span>
+                    <span class="review-verdict">Thoughtful &amp; Challenging</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="reviews-closing reveal">
+            <blockquote>
+                "Death is often dismissed as an interruption to the business of living. In Randall Johnson's <em>After This</em>, it is portrayed instead as a divine appointment."
+            </blockquote>
+            <cite>— Kirkus Reviews</cite>
+            <div style="margin-top:1.8rem">
+                <a href="https://www.amazon.com/AFTER-THIS-Life-Death-Judgment-ebook/dp/B09Y1WQLB1" target="_blank" class="amazon-badge">
+                    <svg viewBox="0 0 24 24"><path d="M.045 18.02c.072-.116.187-.124.348-.022 3.636 2.11 7.594 3.166 11.87 3.166 2.852 0 5.668-.588 8.447-1.76.306-.13.577-.087.41.29-1.527 3.21-4.927 4.84-8.946 4.84-5.006 0-9.07-2.5-12.13-7.514zm7.817-9.03c0-1.012-.966-1.808-2.16-1.808-1.234 0-2.063.796-2.063 1.808v.28c0 .21.168.42.406.42h3.41c.238 0 .406-.21.406-.42v-.28zm8.07 0c0-1.012-.966-1.808-2.16-1.808-1.234 0-2.063.796-2.063 1.808v.28c0 .21.168.42.406.42h3.41c.238 0 .406-.21.406-.42v-.28zM12 14.16c-2.268 0-3.96-1.12-5.31-3.36-.21-.336-.042-.672.336-.672h9.948c.378 0 .546.336.336.672-1.35 2.24-3.042 3.36-5.31 3.36z"/></svg>
+                    READ <em>AFTER THIS</em> ON AMAZON
+                </a>
+            </div>
+        </div>
+
+    </section>
+</main>
+
+<!-- GALLERY -->
+<main id="gallery" class="page">
+    <section class="section">
+        <div class="section-header reveal">
+            <span class="section-eyebrow">GALLERY</span>
+            <h2 class="section-title">Moments &amp; Memories</h2>
+            <div class="section-rule"></div>
+            <p class="section-subtitle">Events, travels, and life between the pages</p>
+        </div>
+        <div class="gallery-grid">
+            <!-- CHANGE 3: First two items use real photos; rest keep emoji placeholders -->
+            <div class="gallery-item reveal reveal-delay-1">
+                <div class="gallery-img gallery-img--photo">
+                    <img src="g1.jpg" alt="Randall S. Johnson">
+                </div>
+            </div>
+            <div class="gallery-item reveal reveal-delay-2">
+                <div class="gallery-img gallery-img--photo">
+                    <img src="g2.jpg" alt="Randall &amp; Cynthia Johnson">
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- CONTACT -->
+<main id="contact" class="page">
+    <section class="section">
+        <div class="section-header reveal">
+            <span class="section-eyebrow">GET IN TOUCH</span>
+            <h2 class="section-title">Connect With R.S. Johnson</h2>
+            <div class="section-rule"></div>
+            <p class="section-subtitle">Honest, open, and always growing — reach out anytime</p>
+        </div>
+        <div class="contact-container">
+            <form class="contact-form reveal reveal-left" id="contactForm">
+                <div class="form-group">
+                    <label>YOUR NAME</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label>YOUR EMAIL</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label>SUBJECT</label>
+                    <input type="text" id="subject" required>
+                </div>
+                <div class="form-group">
+                    <label>MESSAGE</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+            </form>
+            <div class="contact-info reveal reveal-right">
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div>
+                        <div class="contact-label">EMAIL</div>
+                        <!-- EMAIL UPDATED -->
+                        <div class="contact-value"><a href="mailto:rndlljhnsn@gmail.com">rndlljhnsn@gmail.com</a></div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <div class="contact-label">LOCATION</div>
+                        <div class="contact-value">Rochester, NY &amp; St. Petersburg, FL</div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📚</div>
+                    <div>
+                        <div class="contact-label">BOOK ON AMAZON</div>
+                        <div class="contact-value"><a href="https://www.amazon.com/AFTER-THIS-Life-Death-Judgment-ebook/dp/B09Y1WQLB1" target="_blank">After This — Available Now</a></div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🌐</div>
+                    <div>
+                        <div class="contact-label">WEBSITE</div>
+                        <div class="contact-value">randallsjohnson.org</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section reveal">
+            <h3>R.S. JOHNSON</h3>
+            <p>Christian author, marathoner, and storyteller — spreading the gospel message of Jesus Christ to the world, one reader at a time.</p>
+            <br>
+            <p><em>"Jesus first, Others second, I'm third."</em></p>
+        </div>
+        <div class="footer-section reveal reveal-delay-1">
+            <h3>NAVIGATE</h3>
+            <a onclick="show(event,'home')">Home</a>
+            <a onclick="show(event,'about')">About</a>
+            <a onclick="show(event,'books')">Books</a>
+            <a onclick="show(event,'reviews')">Reviews</a>
+            <a onclick="show(event,'gallery')">Gallery</a>
+            <a onclick="show(event,'contact')">Contact</a>
+        </div>
+        <div class="footer-section reveal reveal-delay-2">
+            <h3>THE BOOK</h3>
+            <a href="https://www.amazon.com/AFTER-THIS-Life-Death-Judgment-ebook/dp/B09Y1WQLB1" target="_blank">After This on Amazon</a>
+            <a onclick="show(event,'contact')">Request Review Copy</a>
+            <a onclick="show(event,'contact')">Speaking Inquiries</a>
+            <a onclick="show(event,'contact')">Get Notified — Second Novel</a>
+        </div>
+        <div class="footer-section reveal reveal-delay-3">
+            <h3>CONTACT</h3>
+            <p>Rochester, NY &amp; St. Petersburg, FL</p>
+            <p>randallsjohnson.org</p>
+            <p>Mon–Fri: 9AM–6PM</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2024 R.S. Johnson. All rights reserved. | <em>After This</em> — Available on Amazon</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
